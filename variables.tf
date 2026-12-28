@@ -27,3 +27,8 @@ variable "public_subnet_cidr" {
   type        = string
   default     = "10.0.1.0/24"
 }
+variable "database_port" {
+  description = "Database port (5432 for PostgreSQL, 3306 for MySQL)"
+  type        = number
+  default     = 5432
+}
